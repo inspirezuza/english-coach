@@ -1,0 +1,9 @@
+# Personal practice data — never commit (keeps your level, writing, and mistakes private)
+progress/*
+!progress/.gitkeep
+
+# OS / editor / deps
+.DS_Store
+Thumbs.db
+node_modules/
+*.log

@@ -1,0 +1,10 @@
+{
+  "name": "english-coach",
+  "version": "0.1.0",
+  "description": "A self-tracking daily English tutor for the CLI: adaptive sessions, FSRS spaced repetition, no-bias level evaluation (CEFR/IELTS), and an HTML progress dashboard.",
+  "author": { "name": "devagentic67" },
+  "license": "MIT",
+  "keywords": ["english", "language-learning", "spaced-repetition", "fsrs", "cefr", "tutor"],
+  "commands": "./.claude/commands",
+  "skills": "./.claude/skills"
+}
